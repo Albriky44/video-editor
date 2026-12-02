@@ -1,17 +1,17 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>سياسة الخصوصية - CutMaster</title>
+  <title>Privacy Policy - CutMaster</title>
   <style>
     :root {
       --bg: #0f131a;
       --card: #171d28;
       --text: #eef2f7;
-      --muted: #a7b3c4;
+      --muted: #b4c0d0;
       --accent: #38bdf8;
-      --border: rgba(255, 255, 255, 0.09);
+      --border: rgba(255, 255, 255, 0.1);
     }
     * { box-sizing: border-box; }
     body {
@@ -23,7 +23,7 @@
       line-height: 1.8;
     }
     .container {
-      max-width: 820px;
+      max-width: 840px;
       margin: 0 auto;
       background: var(--card);
       border: 1px solid var(--border);
@@ -31,9 +31,37 @@
       padding: 28px 24px;
       box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
     }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+    .lang-switch {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      background: rgba(255, 255, 255, 0.04);
+    }
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      padding: 8px 14px;
+      font-size: 0.9rem;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      color: #08121e;
+    }
     h1 {
       margin: 0 0 8px;
-      font-size: 1.75rem;
+      font-size: 1.7rem;
       color: var(--accent);
     }
     .updated {
@@ -45,7 +73,7 @@
     }
     h2 {
       margin: 24px 0 10px;
-      font-size: 1.2rem;
+      font-size: 1.18rem;
       color: var(--text);
     }
     p, li {
@@ -53,7 +81,7 @@
       font-size: 1rem;
     }
     ul {
-      padding-right: 20px;
+      padding-inline-start: 22px;
       margin: 8px 0;
     }
     li {
@@ -73,54 +101,142 @@
       font-size: 0.9rem;
       color: var(--muted);
     }
+    .hidden {
+      display: none;
+    }
   </style>
 </head>
 <body>
   <div class="container">
-    <h1>سياسة الخصوصية لتطبيق CutMaster</h1>
-    <div class="updated">آخر تحديث: ديسمبر 2026</div>
+    <div class="topbar">
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button id="btn-ar" class="lang-btn active" type="button" onclick="setLang('ar')">العربية</button>
+        <button id="btn-en" class="lang-btn" type="button" onclick="setLang('en')">English</button>
+      </div>
+    </div>
 
-    <p>
-      يحترم تطبيق <strong>CutMaster</strong> خصوصيتك ويلتزم بحماية بياناتك الشخصية وملفات الوسائط الخاصة بك. توضح هذه السياسة كيفية تعامل التطبيق مع المعلومات عند استخدام ميزات تحرير وضغط ودمج الفيديوهات.
-    </p>
+    <!-- Arabic Content -->
+    <div id="content-ar" lang="ar" dir="rtl">
+      <h1>سياسة الخصوصية لتطبيق CutMaster</h1>
+      <div class="updated">آخر تحديث: ديسمبر 2026</div>
 
-    <h2>1. معالجة ملفات الفيديو والوسائط محلياً</h2>
-    <ul>
-      <li>تتم عمليات اختيار الفيديوهات، والضغط، والدمج، والمعاينة، وحفظ الملفات الناتجة <strong>محلياً على جهازك</strong>.</li>
-      <li>لا يقوم تطبيق CutMaster برفع مقاطع الفيديو الخاصة بك أو مشاركتها أو تخزينها على خوادم خارجية مملوكة للمطور.</li>
-    </ul>
+      <p>
+        يحترم تطبيق <strong>CutMaster</strong> خصوصيتك ويلتزم بحماية بياناتك الشخصية وملفات الوسائط الخاصة بك. توضح هذه السياسة كيفية تعامل التطبيق مع المعلومات عند استخدام ميزات تحرير وضغط ودمج الفيديوهات.
+      </p>
 
-    <h2>2. الأذونات التي يطلبها التطبيق</h2>
-    <ul>
-      <li><strong>الوصول إلى الصور والفيديوهات / التخزين:</strong> يُستخدم فقط لتمكينك من اختيار مقاطع الفيديو المراد تحريرها وحفظ الملفات الناتجة في ذاكرة جهازك بناءً على طلبك.</li>
-      <li><strong>الاتصال بالإنترنت:</strong> قد يُستخدم للتحقق من حالة الاشتراك أو الوصول إلى صفحات الدعم والسياسات المرتبطة بالمتجر.</li>
-    </ul>
+      <h2>1. معالجة ملفات الفيديو والوسائط محلياً</h2>
+      <ul>
+        <li>تتم عمليات اختيار الفيديوهات، والضغط، والدمج، والمعاينة، وحفظ الملفات الناتجة <strong>محلياً على جهازك</strong>.</li>
+        <li>لا يقوم تطبيق CutMaster برفع مقاطع الفيديو الخاصة بك أو مشاركتها أو تخزينها على خوادم خارجية مملوكة للمطور.</li>
+      </ul>
 
-    <h2>3. المدفوعات والاشتراكات</h2>
-    <ul>
-      <li>تتم عمليات الشراء والاشتراكات وإدارتها بالكامل عبر خدمات الدفع الرسمية في المتجر الإلكتروني (مثل Google Play أو AppGallery).</li>
-      <li>لا يقوم التطبيق بتخزين أرقام بطاقات الدفع أو بياناتك المالية الحساسة بشكل مباشر.</li>
-    </ul>
+      <h2>2. الأذونات التي يطلبها التطبيق</h2>
+      <ul>
+        <li><strong>الوصول إلى الصور والفيديوهات / التخزين:</strong> يُستخدم فقط لتمكينك من اختيار مقاطع الفيديو المراد تحريرها وحفظ الملفات الناتجة في ذاكرة جهازك بناءً على طلبك.</li>
+        <li><strong>الاتصال بالإنترنت:</strong> قد يُستخدم للتحقق من حالة الاشتراك أو الوصول إلى صفحات الدعم والسياسات المرتبطة بالمتجر.</li>
+      </ul>
 
-    <h2>4. حماية البيانات والخصوصية</h2>
-    <p>
-      نعتمد ممارسات تقنية وتنظيمية مناسبة لحماية تجربة الاستخدام، ولا نبيع أو نؤجر أي بيانات للمستخدمين لأطراف ثالثة لأغراض إعلانية.
-    </p>
+      <h2>3. المدفوعات والاشتراكات</h2>
+      <ul>
+        <li>تتم عمليات الشراء والاشتراكات وإدارتها بالكامل عبر خدمات الدفع الرسمية في المتجر الإلكتروني (مثل Google Play أو AppGallery).</li>
+        <li>لا يقوم التطبيق بتخزين أرقام بطاقات الدفع أو بياناتك المالية الحساسة بشكل مباشر.</li>
+      </ul>
 
-    <h2>5. التعديلات على سياسة الخصوصية</h2>
-    <p>
-      قد يتم تحديث هذه الصفحة من وقت إلى آخر لتعكس أي تحسينات في التطبيق أو متطلبات المتاجر. سيتم نشر أي تحديث هنا مع تعديل تاريخ "آخر تحديث".
-    </p>
+      <h2>4. حماية البيانات والخصوصية</h2>
+      <p>
+        نعتمد ممارسات تقنية وتنظيمية مناسبة لحماية تجربة الاستخدام، ولا نبيع أو نؤجر أي بيانات للمستخدمين لأطراف ثالثة لأغراض إعلانية.
+      </p>
 
-    <h2>6. التواصل معنا</h2>
-    <p>
-      إذا كان لديك أي استفسار حول سياسة الخصوصية أو تطبيق CutMaster، يمكنك التواصل عبر البريد الإلكتروني:
-      <a href="mailto:albreki009@gmail.com">albreki009@gmail.com</a>
-    </p>
+      <h2>5. التعديلات على سياسة الخصوصية</h2>
+      <p>
+        قد يتم تحديث هذه الصفحة من وقت إلى آخر لتعكس أي تحسينات في التطبيق أو متطلبات المتاجر. سيتم نشر أي تحديث هنا مع تعديل تاريخ "آخر تحديث".
+      </p>
 
-    <div class="footer">
-      © 2026 CutMaster — جميع الحقوق محفوظة.
+      <h2>6. التواصل معنا</h2>
+      <p>
+        إذا كان لديك أي استفسار حول سياسة الخصوصية أو تطبيق CutMaster، يمكنك التواصل عبر البريد الإلكتروني:
+        <a href="mailto:albreki009@gmail.com">albreki009@gmail.com</a>
+      </p>
+
+      <div class="footer">
+        © 2026 CutMaster — جميع الحقوق محفوظة.
+      </div>
+    </div>
+
+    <!-- English Content -->
+    <div id="content-en" class="hidden" lang="en" dir="ltr">
+      <h1>Privacy Policy for CutMaster</h1>
+      <div class="updated">Last Updated: December 2026</div>
+
+      <p>
+        <strong>CutMaster</strong> respects your privacy and is committed to protecting your personal information and media files. This Privacy Policy explains how the app handles data when you edit, compress, and merge videos.
+      </p>
+
+      <h2>1. Local Video &amp; Media Processing</h2>
+      <ul>
+        <li>Video selection, compression, merging, previewing, and saving exported files happen <strong>locally on your device</strong>.</li>
+        <li>CutMaster does not upload, share, or store your video files on external servers owned by the developer.</li>
+      </ul>
+
+      <h2>2. App Permissions</h2>
+      <ul>
+        <li><strong>Photos, Videos &amp; Storage Access:</strong> Used strictly so you can choose videos to edit and save exported videos to your device storage at your request.</li>
+        <li><strong>Internet Access:</strong> May be used to verify subscription status or open store support and policy links.</li>
+      </ul>
+
+      <h2>3. Payments &amp; Subscriptions</h2>
+      <ul>
+        <li>All purchases and subscriptions are processed and managed through official app store billing services (such as Google Play or AppGallery).</li>
+        <li>The app does not directly store your payment card numbers or sensitive financial details.</li>
+      </ul>
+
+      <h2>4. Data Protection &amp; Privacy</h2>
+      <p>
+        We apply appropriate technical and organizational measures to safeguard your experience, and we do not sell or rent user data to third parties for advertising purposes.
+      </p>
+
+      <h2>5. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this page periodically to reflect app improvements or store requirements. Any updates will be posted here with an updated "Last Updated" date.
+      </p>
+
+      <h2>6. Contact Us</h2>
+      <p>
+        If you have any questions about this Privacy Policy or CutMaster, contact us at:
+        <a href="mailto:albreki009@gmail.com">albreki009@gmail.com</a>
+      </p>
+
+      <div class="footer">
+        © 2026 CutMaster — All rights reserved.
+      </div>
     </div>
   </div>
+
+  <script>
+    function setLang(lang) {
+      const arEl = document.getElementById('content-ar');
+      const enEl = document.getElementById('content-en');
+      const btnAr = document.getElementById('btn-ar');
+      const btnEn = document.getElementById('btn-en');
+
+      if (lang === 'en') {
+        arEl.classList.add('hidden');
+        enEl.classList.remove('hidden');
+        btnEn.classList.add('active');
+        btnAr.classList.remove('active');
+        document.documentElement.lang = 'en';
+        document.documentElement.dir = 'ltr';
+        document.title = 'Privacy Policy - CutMaster';
+      } else {
+        enEl.classList.add('hidden');
+        arEl.classList.remove('hidden');
+        btnAr.classList.add('active');
+        btnEn.classList.remove('active');
+        document.documentElement.lang = 'ar';
+        document.documentElement.dir = 'rtl';
+        document.title = 'سياسة الخصوصية - CutMaster';
+      }
+    }
+  </script>
 </body>
 </html>
